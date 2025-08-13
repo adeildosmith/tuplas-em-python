@@ -1,0 +1,6 @@
+medidas = (250, 100, 2)
+medidas = [0]==300
+print("item:",medidas)
+
+#não pode alterar números de tuplas
+
